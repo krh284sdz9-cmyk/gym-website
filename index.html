@@ -1388,20 +1388,27 @@ footer span{
   });
 
 
-  document.addEventListener("keydown",function(e){
+  
+  document.addEventListener("keydown", function(e) {
 
-    if(e.key === "Escape"){
+    if (e.key === "Escape") {
 
-      modals.forEach(function(modal){
+      modals.forEach(function(modal) {
 
         modal.classList.remove("active");
 
-        modal.setAttribute("aria-hidden","true");
-            });
+        modal.setAttribute("aria-hidden", "true");
+
+      });
+
+      document.body.style.overflow = "";
+
     }
-  })
+
+  });
 
 })();
+
 </script>
 </body>
 </html>
